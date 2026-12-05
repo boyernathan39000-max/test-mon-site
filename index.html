@@ -409,10 +409,6 @@
 </section>
 
 
-<section class="section" id="actualites" data-obt-section="actualites" hidden data-obt-hide-if-empty><div class="wrap">
-  <div class="section-head center" data-obt-fixe><p class="eyebrow center">Actualités</p><h2>Les nouvelles</h2></div>
-  <div class="obt-grille" data-obt-repeat="actualites.liste"><template><article class="obt-carte"><img data-obt-field-src="photo" src="" alt=""><p class="obt-meta" data-obt-field="date"></p><h3 data-obt-field="titre"></h3><p data-obt-field="texte"></p></article></template></div>
-</div></section>
 <section class="contact section-pad" id="contact">
   <div class="container">
     <div class="contact__grid">
@@ -445,15 +441,11 @@
 </section>
 
 
-<section class="obt-pied" data-obt-section="pied" data-obt-hide-if-empty hidden>
-  <p data-obt-repeat="infos.coordonnees"><template><span><a data-obt-field-href="telephone" href="#"><span data-obt-field="telephone"></span></a> <a data-obt-field-href="courriel" href="#"><span data-obt-field="courriel"></span></a></span></template></p>
-  <p data-obt-repeat="infos.reseaux"><template><a data-obt-field-href="adresse" href="#" data-obt-field="reseau"></a></template></p>
-</section>
 <footer class="footer">
   <div class="container">
     <div class="footer__top">
       <div>
-        <img class="footer__logo" src="assets/img/logo-white.svg" alt="Lyon Country House">
+        <img class="footer__logo" data-obt-src="pied.assets_img_logo_white_svg" src="assets/img/logo-white.svg" alt="Lyon Country House">
         <p data-obt="pied.un_domaine_de_12">Un domaine de 12 hectares de parc et de forêt, à 15 minutes du centre de Lyon. Le temps de reprendre le temps.</p>
         <div class="footer__socials">
           <a data-obt-href="pied.https_www_facebook_com" href="https://www.facebook.com/lyoncountryhouse" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v6h3v-6h2.5l.5-3H14V9c0-.6.4-1 1-1z"/></svg></a>
@@ -461,7 +453,7 @@
         </div>
       </div>
       <div>
-        <h4 data-obt="pied.explorer">Explorer</h4>
+        <h4>Explorer</h4>
         <ul>
           <li><a href="#hebergements">Hébergements</a></li>
           <li><a href="#detente">Détendez-vous</a></li>
@@ -470,7 +462,7 @@
         </ul>
       </div>
       <div>
-        <h4 data-obt="pied.informations">Informations</h4>
+        <h4>Informations</h4>
         <ul>
           <li><a href="#contact">Contact</a></li>
           <li><a href="#">FAQ</a></li>
@@ -479,19 +471,19 @@
         </ul>
       </div>
       <div>
-        <h4 data-obt="pied.legal">Légal</h4>
+        <h4>Légal</h4>
         <ul>
           <li><a href="#">Conditions générales de vente</a></li>
           <li><a href="#">Mentions légales</a></li>
         </ul>
         <div class="footer__badges">
-          <img data-obt-src="pied.assets_img_onlylyon_png" src="assets/img/onlylyon.png" alt="Label ONLYLYON">
+          <img src="assets/img/onlylyon.png" alt="Label ONLYLYON">
         </div>
       </div>
     </div>
     <div class="footer__bottom">
       <span>© <span id="year">2026</span> Lyon Country House — Tous droits réservés.</span>
-      <span data-obt="pied.concu_avec_soin_au">Conçu avec soin, au cœur de la nature.</span>
+      <span>Conçu avec soin, au cœur de la nature.</span>
     </div>
   </div>
 </footer>
