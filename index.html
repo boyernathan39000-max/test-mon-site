@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lyon Country House — Hébergements de charme à 15 min de Lyon</title>
+<meta name="description" content="Un domaine de 12 hectares de parc et forêt aux portes de Lyon. 6 hébergements d'exception, spa, détente et événements sur-mesure à Caluire-et-Cuire. Réservez votre parenthèse nature.">
+<link rel="icon" href="assets/img/favicon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<style data-obt-style>
+[data-obt]{white-space:pre-line}
+.obt-bandeau{background:var(--obt-bandeau-fond,#8c3a21);color:var(--obt-bandeau-texte,#fff);text-align:center;font-size:.95rem}
+.obt-bandeau div{padding:10px 16px}.obt-bandeau a{color:inherit;text-decoration:underline;margin-left:.5rem}
+[data-obt-menu]{top:var(--obt-bandeau-h,0px)!important}
+.obt-langs button{background:none;border:1px solid currentColor;color:inherit;padding:3px 9px;margin-right:5px;cursor:pointer;font:inherit;font-size:.8rem}
+.obt-langs button[aria-current=true]{background:var(--clay,#b06a43);color:#fff;border-color:transparent}
+.obt-grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.obt-carte{background:#fff;border:1px solid #e4dccb;border-radius:10px;padding:22px;margin:0}
+.obt-carte img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;margin-bottom:12px;display:block}
+.obt-carte h3{margin:0 0 6px}.obt-meta{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;opacity:.65;margin:0 0 8px}
+.obt-pied{padding:26px 0;text-align:center;font-size:.92rem}.obt-pied a{color:inherit;margin:0 8px}
+.obt-video{text-align:center;margin:1rem 0 0}
+</style>
+</head>
+<body>
+<div class="obt-bandeau" data-obt-section="haut_de_page" data-obt-repeat="bandeau.annonce" data-obt-offset-header data-obt-keep-empty hidden data-obt-hide-if-empty><template><div><span data-obt-field="texte"></span><a data-obt-field-href="lien" href="#">En savoir plus</a></div></template></div>
+
+
+<header data-obt-menu class="header">
+  <a href="#top" class="header__logo"><img src="assets/img/logo-white.svg" alt="Lyon Country House"></a>
+  <nav class="nav">
+    <ul class="nav__links">
+      <li><a href="#hebergements">Hébergements</a></li>
+      <li><a href="#detente">Détendez-vous</a></li>
+      <li><a href="#evenements">Évènements</a></li>
+      <li><a href="#bon-cadeau">Bon cadeau</a></li>
+      <li><a href="#contact">Informations</a></li>
+    </ul>
+    <div class="nav__cta">
+      <button class="btn btn-dark" data-book>Réserver</button>
+      <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+
+<section class="hero" id="top">
+  <div class="hero__media"><img data-obt-src="accueil.assets_img_hero_jpg" src="assets/img/hero.jpg" alt="Le domaine Lyon Country House au cœur de son parc"></div>
+  <div class="hero__inner">
+    <div class="container">
+      <span data-obt="accueil.caluire_et_cuire_15" class="eyebrow hero__tag">Caluire-et-Cuire · 15 min de Lyon</span>
+      <h1>La nature en grand,<br>la ville à <em>deux pas.</em></h1>
+      <p data-obt="accueil.un_domaine_secret_de" class="hero__sub">Un domaine secret de 12 hectares de parc et de forêt, six hébergements d'exception et un spa rien que pour vous. Le temps de reprendre le temps.</p>
+      <div class="hero__actions">
+        <button class="btn btn-primary" data-book>
+          Réserver maintenant
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+        <a href="#hebergements" class="btn btn-ghost">Découvrir les lieux</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero__scroll">Défiler<span></span></div>
+</section>
+
+
+<div class="booking">
+  <div class="container">
+    <form class="booking__card" id="booking" data-reveal="zoom">
+      <div class="booking__field">
+        <label for="arrival">Arrivée</label>
+        <input type="date" name="arrival" id="arrival" required>
+      </div>
+      <div class="booking__field">
+        <label for="departure">Départ</label>
+        <input type="date" name="departure" id="departure" required>
+      </div>
+      <div class="booking__field">
+        <label for="adults">Adultes</label>
+        <select name="adults" id="adults">
+          <option>1</option><option selected>2</option><option>3</option><option>4</option>
+          <option>5</option><option>6</option><option>7</option><option>8</option>
+        </select>
+      </div>
+      <div class="booking__field">
+        <label for="children">Enfants (4-15 ans)</label>
+        <select name="children" id="children">
+          <option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option>
+        </select>
+      </div>
+      <div class="booking__submit">
+        <button type="submit" class="btn btn-primary">
+          Voir les disponibilités
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+<section data-obt-section="histoire" class="story section-pad">
+  <div class="container">
+    <div class="story__grid">
+      <div class="story__media" data-reveal="left">
+        <div class="img-main reveal-img"><img data-obt-src="histoire.assets_img_hote_lyon" src="assets/img/hote-lyon.jpg" alt="Maison d'hôtes Lyon Country House"></div>
+        <div class="img-float reveal-img"><img data-obt-src="histoire.assets_img_prop_7" src="assets/img/prop-7.jpg" alt="Détails du domaine"></div>
+        <div class="story__badge"><strong data-obt="histoire.12">12</strong><span data-obt="histoire.hectares_de_nature">hectares de nature</span></div>
+      </div>
+      <div class="story__text" data-reveal="right">
+        <span data-obt="histoire.on_ira_tous_au" class="eyebrow">On ira tous au paradis</span>
+        <h2 data-obt="histoire.un_domaine_ou_la" class="section-title">Un domaine où la campagne embrasse la ville</h2>
+        <p data-obt="histoire.a_seulement_15_minutes" class="lead">À seulement 15 minutes du centre de Lyon, le long de la Saône et face à l'Île Barbe, Lyon Country House cultive un luxe rare : l'espace, le silence et le vivant.</p>
+        <p data-obt="histoire.imaginez_un_parc_et">Imaginez un parc et une forêt de 12 hectares, des arbres fruitiers, des bassins d'eau de source et des sentiers ombragés — le tout en pleine zone urbaine. Un écrin unique pensé pour les citadins en quête de respiration, sans jamais s'éloigner des plaisirs de la ville.</p>
+        <p data-obt="histoire.ici_on_deconnecte_des">Ici, on déconnecte des écrans pour se reconnecter à l'essentiel. Venez prendre le temps de reprendre le temps.</p>
+        <div class="stats" data-stagger>
+          <div class="stat"><strong data-count="6">0</strong><span data-obt="histoire.hebergements">Hébergements</span></div>
+          <div class="stat"><strong data-count="12" data-suffix="ha">0</strong><span data-obt="histoire.parc_foret">Parc &amp; forêt</span></div>
+          <div class="stat"><strong data-count="15" data-suffix="min">0</strong><span data-obt="histoire.de_lyon_centre">De Lyon centre</span></div>
+          <div class="stat"><strong data-count="1" data-suffix="">0</strong><span data-obt="histoire.spa_privatif">Spa privatif</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section data-obt-section="hebergements" class="acco section-pad" id="hebergements">
+  <div class="container">
+    <div class="acco__head">
+      <div data-reveal>
+        <span data-obt="hebergements.nos_hebergements" class="eyebrow">Nos hébergements</span>
+        <h2 data-obt="hebergements.six_refuges_mille_facons" class="section-title">Six refuges, mille façons de s'évader</h2>
+      </div>
+      <p data-obt="hebergements.de_la_suite_intimiste" class="lead" data-reveal="right">De la suite intimiste à la tour de garde familiale, chaque hébergement a son caractère. Tous partagent la même vue : la nature, à perte de regard.</p>
+    </div>
+
+    <div class="acco__grid" data-stagger>
+
+      
+      <article class="card" data-acco='{"name":"La tour de garde","guests":"6","size":"120 m²","price":"250","img":"assets/img/tour-de-garde-1.jpg","long":"La pièce maîtresse du domaine. Cette tour de caractère déploie 120 m² sur plusieurs niveaux, parfaite pour une grande famille ou un séjour entre amis. Volumes généreux, vues plongeantes sur le parc et atmosphère hors du temps.","amenities":["Jusquà 6 personnes","Salon spacieux","Cuisine équipée","Vue sur le parc","Salle de bain privative","Accès spa","Wifi","Parking gratuit"]}'>
+        <div class="card__media reveal-img">
+          <img data-obt-src="hebergements.assets_img_tour_de" src="assets/img/tour-de-garde-1.jpg" alt="La tour de garde">
+          <span class="card__price">dès <b>250€</b></span>
+        </div>
+        <div class="card__body">
+          <h3 data-obt="hebergements.la_tour_de_garde">La tour de garde</h3>
+          <div class="card__meta">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>6 pers.</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 3v18"/></svg>120 m²</span>
+          </div>
+          <p data-obt="hebergements.une_tour_d_exception" class="card__desc">Une tour d'exception sur plusieurs niveaux, idéale pour les grandes tablées et les séjours en famille.</p>
+          <div class="card__foot">
+            <a class="link-arrow">Plus de détails <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      
+      <article class="card" data-acco='{"name":"Suite d hôtes des cèdres","guests":"2","size":"25 m² + salon partagé","price":"145","img":"assets/img/cedres-1.jpg","long":"Une suite romantique nichée sous les cèdres centenaires. 25 m² raffinés prolongés par un salon partagé chaleureux. Le cocon idéal pour une escapade à deux, entre douceur et nature.","amenities":["2 personnes","Salon partagé","Literie premium","Salle de bain privative","Vue jardin","Accès spa","Wifi","Petit-déjeuner possible"]}'>
+        <div class="card__media reveal-img">
+          <img data-obt-src="hebergements.assets_img_cedres_1" src="assets/img/cedres-1.jpg" alt="Suite d'hôtes des cèdres">
+          <span class="card__price">dès <b>145€</b></span>
+        </div>
+        <div class="card__body">
+          <h3 data-obt="hebergements.suite_des_cedres">Suite des cèdres</h3>
+          <div class="card__meta">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>2 pers.</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 3v18"/></svg>25 m²</span>
+          </div>
+          <p data-obt="hebergements.une_suite_intimiste_sous" class="card__desc">Une suite intimiste sous les cèdres centenaires, avec salon partagé pour une escapade à deux.</p>
+          <div class="card__foot">
+            <a class="link-arrow">Plus de détails <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      
+      <article class="card" data-acco='{"name":"Suite d hôtes du parc","guests":"2","size":"25 m² + salon partagé","price":"145","img":"assets/img/parc-1.jpg","long":"Ouverte sur les 12 hectares du domaine, la suite du parc offre une immersion totale dans le vert. 25 m² lumineux et un salon partagé pour savourer chaque instant face à la nature.","amenities":["2 personnes","Salon partagé","Vue panoramique parc","Literie premium","Salle de bain privative","Accès spa","Wifi","Parking gratuit"]}'>
+        <div class="card__media reveal-img">
+          <img data-obt-src="hebergements.assets_img_parc_1" src="assets/img/parc-1.jpg" alt="Suite d'hôtes du parc">
+          <span class="card__price">dès <b>145€</b></span>
+        </div>
+        <div class="card__body">
+          <h3 data-obt="hebergements.suite_du_parc">Suite du parc</h3>
+          <div class="card__meta">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>2 pers.</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 3v18"/></svg>25 m²</span>
+          </div>
+          <p data-obt="hebergements.une_suite_ouverte_sur" class="card__desc">Une suite ouverte sur le parc, baignée de lumière et de verdure, prolongée d'un salon partagé.</p>
+          <div class="card__foot">
+            <a class="link-arrow">Plus de détails <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      
+      <article class="card" data-acco='{"name":"La cabane de la Saône","guests":"4","size":"40 m²","price":"270","img":"assets/img/cabane-saone-1.jpg","long":"Les pieds presque dans leau, cette cabane de 40 m² vous installe au plus près de la Saône. Un hébergement insolite et confortable, pensé pour quatre, où le clapotis de la rivière rythme les journées.","amenities":["4 personnes","Vue rivière","Terrasse privative","Cuisine équipée","Salle de bain privative","Accès spa","Wifi","Expérience insolite"]}'>
+        <div class="card__media reveal-img">
+          <img data-obt-src="hebergements.assets_img_cabane_saone" src="assets/img/cabane-saone-1.jpg" alt="La cabane de la Saône">
+          <span class="card__price">dès <b>270€</b></span>
+        </div>
+        <div class="card__body">
+          <h3 data-obt="hebergements.la_cabane_de_la">La cabane de la Saône</h3>
+          <div class="card__meta">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>4 pers.</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 3v18"/></svg>40 m²</span>
+          </div>
+          <p class="card__desc">Une cabane insolite au bord de l'eau, 40 m² de confort bercés par le clapotis de la Saône.</p>
+          <div class="card__foot">
+            <a class="link-arrow">Plus de détails <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      
+      <article class="card" data-acco='{"name":"Le lodge de la Saône","guests":"4","size":"25 m²","price":"220","img":"assets/img/lodge-1.jpg","long":"Un lodge cosy face à la rivière, parfait pour une parenthèse à quatre. 25 m² optimisés avec goût, où le raffinement rencontre le grand air. Réveils paisibles garantis.","amenities":["4 personnes","Vue rivière","Décoration soignée","Salle de bain privative","Accès spa","Wifi","Parking gratuit","Calme absolu"]}'>
+        <div class="card__media reveal-img">
+          <img data-obt-src="hebergements.assets_img_lodge_1" src="assets/img/lodge-1.jpg" alt="Le lodge de la Saône">
+          <span class="card__price">dès <b>220€</b></span>
+        </div>
+        <div class="card__body">
+          <h3 data-obt="hebergements.le_lodge_de_la">Le lodge de la Saône</h3>
+          <div class="card__meta">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>4 pers.</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 3v18"/></svg>25 m²</span>
+          </div>
+          <p data-obt="hebergements.un_lodge_cosy_face" class="card__desc">Un lodge cosy face à la Saône, raffiné et lumineux, pour des réveils paisibles à quatre.</p>
+          <div class="card__foot">
+            <a class="link-arrow">Plus de détails <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      
+      <article class="card" data-acco='{"name":"La cabane du trappeur","guests":"2","size":"13 m²","price":"180","img":"assets/img/trappeur-1.jpg","long":"Le nid douillet du domaine. 13 m² tout en bois, blottis dans la verdure, pour une escapade romantique et déconnectée. Lessentiel, sublimé — rien de plus, rien de moins.","amenities":["2 personnes","Cabane bois","En pleine nature","Salle de bain privative","Accès spa","Wifi","Escapade romantique","Déconnexion totale"]}'>
+        <div class="card__media reveal-img">
+          <img data-obt-src="hebergements.assets_img_trappeur_1" src="assets/img/trappeur-1.jpg" alt="La cabane du trappeur">
+          <span class="card__price">dès <b>180€</b></span>
+        </div>
+        <div class="card__body">
+          <h3 data-obt="hebergements.la_cabane_du_trappeur">La cabane du trappeur</h3>
+          <div class="card__meta">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>2 pers.</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 3v18"/></svg>13 m²</span>
+          </div>
+          <p data-obt="hebergements.un_nid_de_bois" class="card__desc">Un nid de bois en pleine verdure, l'essentiel sublimé pour une escapade romantique déconnectée.</p>
+          <div class="card__foot">
+            <a class="link-arrow">Plus de détails <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<section data-obt-section="detente" class="relax section-pad" id="detente">
+  <div class="container">
+    <div class="relax__intro" data-reveal>
+      <span data-obt="detente.detendez_vous" class="eyebrow center" style="justify-content:flex-start">Détendez-vous</span>
+      <h2 data-obt="detente.reprendre_le_temps_tout" class="section-title">Reprendre le temps, tout simplement</h2>
+      <p data-obt="detente.spa_privatif_bassins_d" class="lead">Spa privatif, bassins d'eau de source, hectares de forêt et jeux en plein air : ici, chaque instant est une invitation à ralentir. Laissez les écrans derrière vous.</p>
+    </div>
+
+    <div class="relax__grid" data-stagger>
+      <div class="xp xp--lg reveal-img">
+        <img data-obt-src="detente.assets_img_prop_3" src="assets/img/prop-3.jpg" alt="Spa et bassins du domaine">
+        <div class="xp__body">
+          <h3 data-obt="detente.spa_bassins">Spa &amp; bassins</h3>
+          <p data-obt="detente.un_spa_entierement_dedie">Un spa entièrement dédié aux résidents : jacuzzi ouvert sur les terrasses-jardins, sauna et douche sensorielle. Réservé aux adultes (16+).</p>
+        </div>
+      </div>
+      <div class="xp xp--sm reveal-img">
+        <img data-obt-src="detente.assets_img_prop_9" src="assets/img/prop-9.jpg" alt="Parc et forêt de 12 hectares">
+        <div class="xp__body">
+          <h3 data-obt="detente.parc_foret_12_ha">Parc &amp; forêt — 12 ha</h3>
+          <p data-obt="detente.baladez_vous_entre_fleurs">Baladez-vous entre fleurs, arbres fruitiers et forêt de conifères. Hamacs disséminés sur les sentiers pour des siestes face au vert.</p>
+        </div>
+      </div>
+      <div class="xp xp--third reveal-img">
+        <img data-obt-src="detente.assets_img_prop_1" src="assets/img/prop-1.jpg" alt="Bassins d'eau de source naturelle">
+        <div class="xp__body">
+          <h3 data-obt="detente.bassins_d_eau_de">Bassins d'eau de source</h3>
+          <p data-obt="detente.deux_anciens_bassins_en">Deux anciens bassins en pierre alimentés à l'eau de source naturelle, nichés au cœur du parc.</p>
+        </div>
+      </div>
+      <div class="xp xp--third reveal-img">
+        <img data-obt-src="detente.assets_img_dog_jpg" src="assets/img/dog.jpg" alt="Les animaux du domaine">
+        <div class="xp__body">
+          <h3 data-obt="detente.animaux_du_domaine">Animaux du domaine</h3>
+          <p data-obt="detente.une_ferme_paisible_et">Une ferme paisible et des compagnons à quatre pattes qui font tout le charme des lieux.</p>
+        </div>
+      </div>
+      <div class="xp xp--third reveal-img">
+        <img data-obt-src="detente.assets_img_prop_11" src="assets/img/prop-11.jpg" alt="Jeux d'extérieur et activités">
+        <div class="xp__body">
+          <h3 data-obt="detente.petanque_molkky_balades">Pétanque, mölkky &amp; balades</h3>
+          <p data-obt="detente.jeux_en_plein_air">Jeux en plein air sur le domaine et activités lyonnaises organisées sur demande par notre équipe.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section data-obt-section="evenements" class="events section-pad" id="evenements">
+  <div class="container">
+    <div class="events__grid">
+      <div class="events__media" data-reveal="left">
+        <img data-obt-src="evenements.assets_img_portrait_2" class="tall reveal-img" src="assets/img/portrait-2.jpg" alt="Réception au domaine">
+        <img data-obt-src="evenements.assets_img_prop_5" class="wide reveal-img" src="assets/img/prop-5.jpg" alt="Espace événementiel">
+        <img data-obt-src="evenements.assets_img_prop_8" class="wide reveal-img" src="assets/img/prop-8.jpg" alt="Séminaire en pleine nature">
+      </div>
+      <div class="events__text" data-reveal="right">
+        <span data-obt="evenements.evenements_prives_professionnels" class="eyebrow">Évènements privés &amp; professionnels</span>
+        <h2 data-obt="evenements.vos_plus_beaux_moments" class="section-title">Vos plus beaux moments, en pleine nature</h2>
+        <p data-obt="evenements.mariage_anniversaire_grand_diner" class="lead">Mariage, anniversaire, grand dîner de famille ou séminaire d'entreprise : le domaine devient l'écrin sur-mesure de vos évènements, à 15 minutes de Lyon.</p>
+        <ul class="events__list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m20 6-11 11-5-5"/></svg><span><b data-obt="evenements.evenements_prives">Évènements privés</b> — mariage, baptême, communion, EVJF, anniversaire et grandes tablées familiales.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m20 6-11 11-5-5"/></svg><span><b data-obt="evenements.seminaires_d_entreprise">Séminaires d'entreprise</b> — un cadre nature ressourçant pour vos journées de travail et team-buildings.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m20 6-11 11-5-5"/></svg><span><b data-obt="evenements.reponse_sur_mesure">Réponse sur-mesure</b> — nous vous accompagnons dans la réflexion et l'organisation, de A à Z.</span></li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Présenter mon projet</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section data-obt-section="bon_cadeau" class="gift section-pad" id="bon-cadeau">
+  <div class="gift__bg"><img data-obt-src="bon_cadeau.assets_img_prop_2" src="assets/img/prop-2.jpg" alt="Offrir un séjour"></div>
+  <div class="container">
+    <div class="gift__inner" data-reveal>
+      <span class="eyebrow" style="color:var(--cream)"><span></span>Bon cadeau</span>
+      <h2 data-obt="bon_cadeau.offrez_une_parenthese_hors" class="section-title">Offrez une parenthèse hors du temps</h2>
+      <p data-obt="bon_cadeau.un_sejour_une_nuit" class="lead">Un séjour, une nuit en cabane, un moment au spa… Le plus beau des cadeaux se vit ici. Offrez à ceux que vous aimez une évasion à deux pas de Lyon.</p>
+      <div class="hero__actions">
+        <button class="btn btn-primary" data-book>
+          Offrir un bon cadeau
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section data-obt-section="avis" class="reviews section-pad">
+  <div class="container">
+    <div data-reveal>
+      <div class="reviews__stars">★★★★★</div>
+      <span data-obt="avis.ils_ont_vecu_l" class="eyebrow center">Ils ont vécu l'expérience</span>
+      <h2 data-obt="avis.un_avant_gout_du" class="section-title">Un avant-goût du paradis</h2>
+    </div>
+    <div class="reviews__grid" data-stagger>
+      <div class="review">
+        <div class="review__stars">★★★★★</div>
+        <p data-obt="avis.difficile_de_croire_que">« Difficile de croire que Lyon est à 15 minutes. Le parc, le calme, le spa… Une bulle hors du temps absolument magique. »</p>
+        <div class="review__author"><div data-obt="avis.c" class="review__avatar">C</div><div><b data-obt="avis.camille_r">Camille R.</b><span data-obt="avis.sejour_en_couple">Séjour en couple</span></div></div>
+      </div>
+      <div class="review">
+        <div class="review__stars">★★★★★</div>
+        <p data-obt="avis.la_cabane_au_bord">« La cabane au bord de la Saône est un rêve éveillé. Accueil chaleureux, cadre exceptionnel. On a déjà hâte de revenir. »</p>
+        <div class="review__author"><div data-obt="avis.t" class="review__avatar">T</div><div><b data-obt="avis.thomas_lea">Thomas &amp; Léa</b><span data-obt="avis.la_cabane_de_la">La cabane de la Saône</span></div></div>
+      </div>
+      <div class="review">
+        <div class="review__stars">★★★★★</div>
+        <p data-obt="avis.nous_avons_organise_notre">« Nous avons organisé notre séminaire ici : un cadre nature unique, une équipe aux petits soins. Nos équipes en parlent encore. »</p>
+        <div class="review__author"><div data-obt="avis.m" class="review__avatar">M</div><div><b data-obt="avis.marion_d">Marion D.</b><span data-obt="avis.seminaire_d_entreprise">Séminaire d'entreprise</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section data-obt-section="acces" class="access section-pad">
+  <div class="container">
+    <div class="access__grid">
+      <div data-reveal="left">
+        <span data-obt="acces.nous_rejoindre" class="eyebrow">Nous rejoindre</span>
+        <h2 data-obt="acces.aux_portes_de_lyon" class="section-title">Aux portes de Lyon, loin de tout</h2>
+        <p data-obt="acces.montee_du_vernay_69300" class="lead">Montée du Vernay, 69300 Caluire-et-Cuire. Le long de la Saône, face à l'Île Barbe — facile d'accès, impossible à oublier.</p>
+        <div class="access__items">
+          <div class="access__item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 11h14l-1.5-4.5A2 2 0 0 0 15.6 5H8.4a2 2 0 0 0-1.9 1.5L5 11ZM5 11v6m14-6v6M7 17v2M17 17v2"/><circle cx="7.5" cy="14" r="1"/><circle cx="16.5" cy="14" r="1"/></svg>
+            <div><h4 data-obt="acces.en_voiture">En voiture</h4><p data-obt="acces.acces_direct_depuis_les">Accès direct depuis les autoroutes A6, A7, A32, A40, A42 et A46. Parking gratuit sur place.</p></div>
+          </div>
+          <div class="access__item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 15V6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v9M4 15h16M4 15l-1 4m17-4 1 4M8 19v2m8-2v2M8 7h8"/></svg>
+            <div><h4 data-obt="acces.en_train">En train</h4><p data-obt="acces.gare_de_lyon_part">Gare de Lyon Part-Dieu à seulement 12 minutes du domaine.</p></div>
+          </div>
+          <div class="access__item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 16l8-2 4-9 2 1-1 8 5-1 1 2-19 4z"/></svg>
+            <div><h4 data-obt="acces.en_avion">En avion</h4><p data-obt="acces.aeroport_lyon_saint_exupery">Aéroport Lyon-Saint-Exupéry à 30 min · Aéroport de Genève à 1h25.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="access__map" data-reveal="right">
+        <iframe loading="lazy" title="Localisation Lyon Country House" src="https://maps.google.com/maps?q=Lyon%20country%20house&t=m&z=14&output=embed&iwloc=near"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" id="actualites" data-obt-section="actualites" hidden data-obt-hide-if-empty><div class="wrap">
+  <div class="section-head center" data-obt-fixe><p class="eyebrow center">Actualités</p><h2>Les nouvelles</h2></div>
+  <div class="obt-grille" data-obt-repeat="actualites.liste"><template><article class="obt-carte"><img data-obt-field-src="photo" src="" alt=""><p class="obt-meta" data-obt-field="date"></p><h3 data-obt-field="titre"></h3><p data-obt-field="texte"></p></article></template></div>
+</div></section>
+<section class="contact section-pad" id="contact">
+  <div class="container">
+    <div class="contact__grid">
+      <div data-reveal="left">
+        <span data-obt="contact.informations_contact" class="eyebrow">Informations &amp; contact</span>
+        <h2 data-obt="contact.parlons_de_votre_prochaine" class="section-title">Parlons de votre prochaine escapade</h2>
+        <p data-obt="contact.une_question_un_projet" class="lead">Une question, un projet d'évènement, une demande sur-mesure ? Notre équipe vous répond avec plaisir.</p>
+        <div class="contact__info">
+          <a href="mailto:contact@lyoncountryhouse.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 5h18v14H3z"/><path d="m3 6 9 7 9-7"/></svg>contact@lyoncountryhouse.com</a>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.5-7-11a7 7 0 0 1 14 0c0 4.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>Montée du Vernay, 69300 Caluire-et-Cuire</span>
+        </div>
+        <div class="hero__actions" style="margin-top:34px">
+          <button class="btn btn-primary" data-book>Réserver un séjour</button>
+        </div>
+      </div>
+      <form class="form" data-reveal="right" onsubmit="event.preventDefault(); this.reset(); alert('Merci ! Votre message a bien été envoyé. Nous vous répondrons rapidement.');">
+        <div class="row">
+          <div><label>Prénom &amp; nom</label><input type="text" placeholder="Votre nom" required></div>
+          <div><label>Email</label><input type="email" placeholder="vous@email.com" required></div>
+        </div>
+        <div class="row">
+          <div><label>Téléphone</label><input type="tel" placeholder="06 ..."></div>
+          <div><label>Sujet</label><input type="text" placeholder="Séjour, évènement..."></div>
+        </div>
+        <div><label>Votre message</label><textarea placeholder="Dites-nous tout sur votre projet..." required></textarea></div>
+        <button type="submit" class="btn btn-primary" style="justify-self:start">Envoyer le message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<section class="obt-pied" data-obt-section="pied" data-obt-hide-if-empty hidden>
+  <p data-obt-repeat="infos.coordonnees"><template><span><a data-obt-field-href="telephone" href="#"><span data-obt-field="telephone"></span></a> <a data-obt-field-href="courriel" href="#"><span data-obt-field="courriel"></span></a></span></template></p>
+  <p data-obt-repeat="infos.reseaux"><template><a data-obt-field-href="adresse" href="#" data-obt-field="reseau"></a></template></p>
+</section>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div>
+        <img class="footer__logo" src="assets/img/logo-white.svg" alt="Lyon Country House">
+        <p data-obt="pied.un_domaine_de_12">Un domaine de 12 hectares de parc et de forêt, à 15 minutes du centre de Lyon. Le temps de reprendre le temps.</p>
+        <div class="footer__socials">
+          <a data-obt-href="pied.https_www_facebook_com" href="https://www.facebook.com/lyoncountryhouse" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v6h3v-6h2.5l.5-3H14V9c0-.6.4-1 1-1z"/></svg></a>
+          <a data-obt-href="pied.https_www_instagram_com" href="https://www.instagram.com/lyoncountryhouse" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4 data-obt="pied.explorer">Explorer</h4>
+        <ul>
+          <li><a href="#hebergements">Hébergements</a></li>
+          <li><a href="#detente">Détendez-vous</a></li>
+          <li><a href="#evenements">Évènements</a></li>
+          <li><a href="#bon-cadeau">Bon cadeau</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-obt="pied.informations">Informations</h4>
+        <ul>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Presse</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-obt="pied.legal">Légal</h4>
+        <ul>
+          <li><a href="#">Conditions générales de vente</a></li>
+          <li><a href="#">Mentions légales</a></li>
+        </ul>
+        <div class="footer__badges">
+          <img data-obt-src="pied.assets_img_onlylyon_png" src="assets/img/onlylyon.png" alt="Label ONLYLYON">
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> Lyon Country House — Tous droits réservés.</span>
+      <span data-obt="pied.concu_avec_soin_au">Conçu avec soin, au cœur de la nature.</span>
+    </div>
+  </div>
+</footer>
+
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal__overlay"></div>
+  <div class="modal__box"></div>
+</div>
+
+<script src="assets/js/main.js"></script>
+<script src="https://obt-gestion.com/blocks/obt-contenu.js" data-obt-key="n2V2qfkUogHp2HdKIkSHLsfHee4dcnI64P0WOwDXLC4" data-obt-api="https://obt-gestion.com" defer></script>
+</body>
+</html>
